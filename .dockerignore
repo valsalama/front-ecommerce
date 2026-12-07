@@ -1,0 +1,15 @@
+# Librerías y build: la imagen hace su propio npm ci y npm run build
+node_modules/
+dist/
+
+# Git, editores y logs
+.git/
+.vscode/
+.idea/
+*.log
+
+# Archivos que no hacen falta para construir el front
+README.md
+docs/
+tests/
+
